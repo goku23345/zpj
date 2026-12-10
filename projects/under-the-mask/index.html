@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090916">
+  <meta name="description" content="UNDER THE MASK：未来赛博香港的2D像素动作游戏。认识陈朗与R-07，下载七关Demo。">
+  <title>UNDER THE MASK｜面具之下，追寻真相</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="redesign.css">
+  <link rel="preload" as="image" href="assets/hero-dynamic.png">
+</head>
+<body>
+  <a class="skip" href="#about">跳至游戏介绍</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="UNDER THE MASK 首页"><span>UNDER</span><small>THE MASK</small></a>
+    <nav aria-label="主导航"><a class="active" href="#home">首页</a><a href="#characters">角色</a><a href="#about">游戏介绍</a></nav>
+    <a class="header-download" href="#download">下载试玩</a>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="city-layer far" aria-hidden="true"></div><div class="city-layer mid" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div><div class="scanlines" aria-hidden="true"></div>
+      <div class="hero-frame" aria-hidden="true"></div><div class="vertical-title" aria-hidden="true">霓虹之下 · 面具之间</div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-cross" aria-hidden="true">＋</span> A CYBER HONG KONG STORY</p>
+        <h1 id="hero-title"><img src="assets/logo-full.png" alt="UNDER THE MASK" width="1280" height="548"></h1>
+        <p class="hero-tagline">面具之下，<br class="mobile-break">追寻真相。</p>
+        <p class="hero-description">霓虹亮起，熟悉的英雄却变得陌生。<br>跟随陈朗，走进城市未被照亮的角落。</p>
+        <div class="actions"><a class="button primary" href="#download">下载试玩</a><a class="button secondary" href="#characters">认识角色</a></div>
+        <p class="version">2D 像素动作 <span>/</span> 未来香港 <span>/</span> 七关 DEMO</p>
+      </div>
+      <div class="hero-figure"><img class="hero-character" src="assets/hero-dynamic.png" alt="陈朗前伸手掌，青色能源剑斜向挥出，紫色衣带随动作展开" width="1024" height="1536" fetchpriority="high"></div>
+      <div class="hero-bottom"><span>HONG KONG, BEYOND THE NEON.</span><a href="#characters">探索面具之下<span class="scroll-line" aria-hidden="true"></span></a><span class="hero-date">DEMO / 2026.12.05</span></div>
+    </section>
+    <section class="story" aria-labelledby="story-title">
+      <div class="story-heading"><p class="eyebrow">THE FIRST DOUBT</p><h2 id="story-title">他熟悉英雄的每个动作。<br>直到这一次。</h2></div>
+      <div class="story-text"><p>17 岁的陈朗住在城郊，课余替街坊送货。他收集“守望者”的救援影像，也一直相信，那副面具意味着安全。</p><p>某天，电视里一个细微的动作与记忆不符。他循着蒙面人的踪迹，进入废弃处理站。英雄为何变得陌生？地下又藏着什么？</p><span class="story-footnote">一场调查，从一丝疑问开始。</span></div>
+    </section>
+    <section class="characters" id="characters" aria-labelledby="characters-heading" data-character="chen">
+      <div class="character-grid" aria-hidden="true"></div><span class="ghost-word" id="character-ghost" aria-hidden="true">CHEN LANG</span>
+      <div class="section-label"><span class="label-line"></span><h2 id="characters-heading">角色</h2><span class="label-en">CHARACTERS</span></div>
+      <div class="character-layout">
+        <div class="character-copy" aria-live="polite" aria-atomic="true">
+          <p class="eyebrow" id="character-role">城郊少年 · 调查的起点</p>
+          <h3 id="character-name">陈朗</h3><p class="character-english" id="character-english">CHEN LANG</p>
+          <span class="short-line" aria-hidden="true"></span>
+          <p class="character-intro" id="character-intro">17 岁，熟悉街区的送货少年。细心、敏捷，也有些固执。一个不寻常的动作，让他开始追查英雄的秘密。</p>
+          <blockquote id="character-quote">“等等……这个动作不一样。”</blockquote>
+          <div class="character-select" role="group" aria-label="选择角色">
+            <button class="portrait selected" type="button" data-select="chen" aria-pressed="true"><span class="portrait-image"><img src="assets/chen-lang.png" alt="" width="930" height="1692"></span><span>陈朗</span></button>
+            <button class="portrait" type="button" data-select="r07" aria-pressed="false"><span class="portrait-image"><img src="assets/r07.png" alt="" width="1024" height="1536"></span><span>R-07</span></button>
+          </div>
+        </div>
+        <div class="character-stage"><div class="character-orbit" aria-hidden="true"></div><img id="character-art" src="assets/chen-lang.png" alt="陈朗完整角色立绘" width="930" height="1692"><span class="art-caption">UNDER THE MASK / CHARACTER</span></div>
+      </div>
+    </section>
+    <section class="experiment" aria-labelledby="experiment-title">
+      <div class="experiment-heading"><p class="eyebrow" id="detail-label">CHARACTER ARCHIVE / CHEN LANG</p><h2 id="experiment-title">从街区出发，<br>追寻英雄的秘密。</h2><p class="experiment-status" id="detail-status">陈朗 · 17 岁 · 城郊学生与街坊跑腿</p></div>
+      <div class="experiment-copy" id="detail-copy" aria-live="polite" aria-atomic="true"><p>陈朗与母亲、外婆生活在城郊，课余替街坊送货。熟悉的巷道、送货袋和随身急救包，构成了他原本平常的生活。社区自卫训练让他学会了用刀、闪避与基本急救。</p><p>他细心、行动快，也有些固执。多年收集守望者救援影像，让他记住了英雄的习惯。电视里一次不寻常的动作，促使他追踪蒙面人的去向，进入废弃处理站。</p><p>他想查清英雄发生了什么，却还没有学会衡量每次冒险的代价。沿途的危险将让他逐渐理解：守护他人，需要的不只是勇气，还有判断与合作。</p></div>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about-copy"><p class="eyebrow">THE CITY HAS ANOTHER SIDE</p><h2 id="about-title">熟悉的城市，<br>陌生的真相。</h2><p>一款以未来赛博香港为背景的 2D 像素动作游戏。少年陈朗因发现英雄的异常，踏入地下世界，追寻面具背后的真相。</p><p>跳跃、闪避、招架。在霓虹街区与废弃设施之间，寻找被遗落的线索。</p><div class="game-tags"><span>像素动作</span><span>地下探索</span><span>Boss 挑战</span></div></div>
+      <div class="about-art" data-scene="city"><img src="assets/city-far.png" alt="游戏中的蓝紫色香港城郊像素场景" width="1542" height="1523" loading="lazy"><img class="about-buildings" src="assets/city-mid.png" alt="" width="1542" height="498" loading="lazy"><div class="scene-label"><span id="scene-english">NEON OUTSKIRTS</span><strong id="scene-name">霓虹城郊</strong><small id="scene-caption">霓虹照亮街道，秘密藏在暗处。</small></div><div class="scene-controls" role="group" aria-label="场景展示"><button type="button" data-scene-select="city" aria-pressed="true">城郊</button><button type="button" data-scene-select="facility" aria-pressed="false">废弃设施</button></div></div>
+    </section>
+    <section class="demo-overview" aria-labelledby="demo-title"><div><p class="eyebrow">INSIDE THE DEMO</p><h2 id="demo-title">七个关卡，一次深入地下的旅程。</h2><p>从最初的移动训练，到混合战斗，再到多层 Boss 战场。当前 Demo 把探索与动作挑战连接成一条完整路线。</p></div><ol class="demo-route"><li><span>起步</span><strong>熟悉移动</strong><p>跳跃、低姿穿行与机关挑战</p></li><li><span>交锋</span><strong>突破敌人</strong><p>近战与远程遭遇，掌握战斗节奏</p></li><li><span>深入</span><strong>打开地下入口</strong><p>寻找钥匙，沿原路返回并继续探索</p></li><li><span>挑战</span><strong>迎战 R-07</strong><p>进入多层战场，寻找进攻机会</p></li></ol></section>
+    <section class="download" id="download" aria-labelledby="download-title"><div class="download-inner"><p class="eyebrow">YOUR INVESTIGATION STARTS HERE</p><h2 id="download-title">下一步，走进面具之下。</h2><p>七关 Demo · 2026 年 12 月 5 日版本</p><a class="button primary download-button" href="https://github.com/goku23345/507games/releases/download/12.5/under.the.mask.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 4 11 3v8H2V4Zm11-1 9-1v9h-9V3ZM2 13h9v8l-9-1v-7Zm11 0h9v9l-9-1v-8Z"/></svg>Windows 试玩下载</a><p class="download-note">完整解压后运行 DodgeStudy.exe，无需安装 Unity。<br>Mac 试玩包尚未提供。</p><a class="release-link" href="https://github.com/goku23345/507games/releases/tag/12.5" target="_blank" rel="noopener noreferrer">查看版本说明</a></div></section>
+  </main>
+  <footer><a class="brand" href="#home"><span>UNDER</span><small>THE MASK</small></a><p>未来香港 · 2D 像素动作游戏</p><a href="https://github.com/goku23345/507games" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eeece6">
+  <meta name="description" content="黎衡的绘画与角色探索：原创角色、临摹练习、动态线稿与肖像素描。">
+  <title>绘画与角色探索 · 黎衡作品集</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="art-explorations.css">
+</head>
+<body>
+  <header class="detail-header">
+    <a class="brand" href="index.html#work">LI HENG <span>✳</span></a>
+    <a class="return" href="index.html#work">← 返回作品集</a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">03 / DRAWING & CHARACTER EXPLORATION</p>
+        <h1 id="page-title">绘画与<br>角色探索<span>。</span></h1>
+        <p class="lead">从想象中的形象、人物的动作，到照片观察中的肖像。这里收录原创角色、临摹练习和人物动态。每组作品的目的不同：设计形象、研究造型，或练习动作。</p>
+        <a class="continue" href="#works">向下看作品 ↓</a>
+      </div>
+      <figure class="hero-art"><img src="assets/art/movement-many-4.png" alt="六组人物动态参考速写，包含奔跑、转身、跳跃和持弓姿态"><figcaption>01 / 人物动态参考练习 · 作品集第 4 页</figcaption></figure>
+      <span class="hero-index" aria-hidden="true">01 — 05</span>
+    </section>
+    <section class="intro" aria-label="作品介绍">
+      <span class="eyebrow">AN ONGOING PRACTICE / 持续的绘画练习</span>
+      <p>原创角色与临摹练习分开展示。临摹页使用已有角色形象作参考，重点练习线条、配色与造型；人物动态页也是参考练习。</p>
+    </section>
+    <section class="work-section dog" aria-labelledby="dog-title">
+      <div class="work-copy"><span class="eyebrow">02 / CHARACTER DRAWING</span><h2 id="dog-title">犬形形象。</h2><p>红色背景上的犬形角色，以张开的嘴和夸张的轮廓表现情绪。</p><span class="medium">数字绘画 · 角色形象</span></div>
+      <figure class="work-image"><img src="assets/art/red-dog.jpg" loading="lazy" alt="红色背景上张口的犬形形象插画"><figcaption>点击图片查看原图</figcaption></figure>
+    </section>
+    <section class="work-section knight" id="knights" aria-labelledby="knight-title">
+      <div class="work-copy"><span class="eyebrow">03 / ORIGINAL CHARACTERS</span><h2 id="knight-title">两位骑士，<br>两种状态。</h2><p>同一题材下的两种人物设计：一位沉稳持剑，一位在战斗中爆发。盔甲结构、披风和姿态都在帮助角色说话。</p><span class="medium">原创角色绘画 · 骑士主题</span></div>
+      <figure class="work-image"><img src="assets/art/pdf-page-2.png" loading="lazy" alt="作品集页面：两位原创骑士角色，左侧为持剑骑士，右侧为红披风骑士"><figcaption>《原创角色绘画》· 作品集第 2 页 · 点击查看大图</figcaption></figure>
+    </section>
+    <section class="work-section studies" aria-labelledby="studies-title">
+      <figure class="work-image"><img src="assets/art/pdf-page-3.png" loading="lazy" alt="作品集页面：三位角色临摹练习，分别为红甲、多臂和双剑角色"><figcaption>《角色临摹练习》· 作品集第 3 页 · 点击查看大图</figcaption></figure>
+      <div class="work-copy"><span class="eyebrow">04 / REFERENCE STUDIES</span><h2 id="studies-title">观察造型，<br>再画一遍。</h2><p>三张临摹练习放在一起，可以看到我怎样处理不同角色的轮廓、颜色和武器细节。这一组以现有角色图像为参考，不作为原创设计展示。</p><span class="medium">角色临摹 · 参考练习</span></div>
+    </section>
+    <section class="work-section portrait" aria-labelledby="portrait-title">
+      <figure class="portrait-image"><img src="assets/art/portrait-study.jpg" loading="lazy" alt="根据照片观察绘制的女性肖像素描"><figcaption>原始作品拍摄记录</figcaption></figure>
+      <div class="work-copy"><span class="eyebrow">05 / OBSERVATION STUDY</span><h2 id="portrait-title">从观察<br>到落笔。</h2><p>以照片为参考的人像素描，练习面部结构、明暗关系和铅笔笔触。保留纸张与拍摄现场，让作品的手绘质感可见。</p><span class="medium">照片参考绘画 · 铅笔素描</span></div>
+    </section>
+    <footer><a href="index.html#work">← 返回作品集</a><span>LI HENG / SELECTED WORK</span></footer>
+  </main>
+  <dialog class="lightbox" aria-label="查看作品原图"><button class="close" type="button" aria-label="关闭图片">×</button><img alt=""></dialog>
+  <script>
+    const box=document.querySelector('.lightbox');
+    const zoom=box.querySelector('img');
+    document.querySelectorAll('.hero-art img,.work-image img,.portrait-image img').forEach(img=>{
+      img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','放大查看：'+img.alt);
+      const open=()=>{zoom.src=img.src;zoom.alt=img.alt;box.showModal();};
+      img.addEventListener('click',open);
+      img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+    });
+    box.querySelector('.close').addEventListener('click',()=>box.close());
+    box.addEventListener('click',e=>{if(e.target===box)box.close();});
+  </script>
+</body>
+</html>

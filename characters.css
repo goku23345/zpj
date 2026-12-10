@@ -1,0 +1,23 @@
+/* Only the closing invitation is restaged for the five Blender characters. */
+#world-canvas{touch-action:pan-y;}
+.assembly-stage h2{font-size:clamp(48px,5.7vw,95px);max-width:43%;top:35%;line-height:1.06}
+.assembly-stage>.overline{max-width:40%}
+.characters-static{display:none}
+.motion-off .assembly-stage{height:auto;min-height:85svh;padding:70px var(--gutter) 35px}
+.motion-off .assembly-stage>.overline,.motion-off .assembly-stage h2,.motion-off .assembly-bottom{position:relative;top:auto;bottom:auto;max-width:100%}
+.motion-off .assembly-stage h2{margin:25px 0;font-size:clamp(42px,7vw,85px)}
+.motion-off .characters-static{display:block;width:100%;height:auto;border-radius:18px;margin:25px 0}
+@media(max-width:700px){
+ .assembly-stage>.overline{top:14%;max-width:90%}
+ .assembly-stage h2{top:21%;max-width:90%;font-size:clamp(36px,10vw,65px);line-height:1.06}
+ .assembly-bottom{bottom:4%}
+}
+@media(min-width:701px) and (max-height:550px){.assembly-stage h2{font-size:6vw}.assembly-stage>.overline{top:21%;font-size:8px}}
+
+.assembly-stage{touch-action:pan-y}.assembly-stage:active{user-select:none}
+
+/* Keep enlarged cards readable on short phones and in static reading mode. */
+@media(max-width:700px) and (max-height:740px){.time-card{top:30%;min-height:355px;padding:18px}.time-card .card-art{height:90px}.time-card h3{font-size:25px}.time-card .card-foot{margin-top:12px}.timeline-heading h2{font-size:30px}}
+.motion-off .time-card{max-width:100%;min-width:0;margin-left:0}
+.motion-off *, .motion-off *::before, .motion-off *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html:has(.motion-off){scroll-behavior:auto!important}

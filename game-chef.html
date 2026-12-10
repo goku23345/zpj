@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eeece6">
+  <meta name="description" content="小厨的历练：李恒的原创角色与 3D 游戏 Demo。">
+  <title>小厨的历练 · 李恒作品集</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="game-chef.css">
+</head>
+<body>
+  <header class="detail-header">
+    <a class="brand" href="index.html#work">LI HENG <span>✳</span></a>
+    <a class="return" href="index.html#work">← 返回作品集</a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="project-title">
+      <figure class="poster"><img src="assets/game-chef.png" alt="《小厨的历练》村庄场景概念海报：厨师主角面对小怪"><figcaption>概念海报 · 基于原创角色形象制作，并非游戏实机截图</figcaption></figure>
+      <div class="hero-copy">
+        <p class="eyebrow">01 / GAME PROJECT</p>
+        <h1 id="project-title">小厨的<br>历练<span>。</span></h1>
+        <p class="lead">我用 Godot 投入约一周制作的 3D 战斗练习 Demo，以原创厨师角色展开战斗与关卡挑战。我负责角色设计、场景资源筛选及大部分地图搭建，并在 AI 辅助下完成基础功能，串联起从村庄进入挑战、击败敌人后返回的游玩流程。</p>
+        <div class="meta"><span>3D 游戏</span><span>原创角色设计</span><span>AI 辅助建模</span></div>
+        <a class="continue" href="#gameplay">观看实机片段 ↓</a>
+      </div>
+    </section>
+    <section class="intro" aria-labelledby="about-title">
+      <p class="eyebrow">THE PROJECT / 项目简介</p>
+      <h2 id="about-title">从角色出发，<br>让世界有了新的故事。</h2>
+      <p>《小厨的历练》是我用 Godot 制作的一周 3D 战斗练习 Demo，参考常见动作游戏的基础玩法。由村庄进入挑战、击败敌人后返回的流程，将原创厨师角色、场景与战斗玩法串联起来。角色设计、场景资源筛选和大部分地图搭建由我完成，基础功能在 AI 辅助下实现；3D 模型制作也使用了 AI 辅助工具。</p>
+    </section>
+    <section class="gameplay" id="gameplay" aria-labelledby="gameplay-title">
+      <div class="gameplay-heading">
+        <div><p class="eyebrow">IN-GAME FOOTAGE / 实机片段</p><h2 id="gameplay-title">看看它如何运转。</h2></div>
+        <p>约 56 秒的实机录制，展示探索与战斗。点击画面即可播放。</p>
+      </div>
+      <video controls playsinline preload="none" poster="assets/game-chef.png" aria-label="小厨的历练实机演示视频">
+        
+        你的浏览器无法播放视频。<a id="chef-video-download" href="#video">下载 MP4 观看</a>。
+      </video>
+      <p class="footage-note">素材说明：主角与小怪为个人设计；视频末段的 Boss 是第三方测试素材，不作为原创角色作品展示。</p>
+    </section>
+    <section class="characters" id="characters" aria-labelledby="characters-title">
+      <div class="section-heading"><p class="eyebrow">CHARACTER DESIGN / 角色设计</p><h2 id="characters-title">一位厨师，<br>一个对手。</h2></div>
+      <div class="character-studies">
+        <article class="character-study">
+          <div class="study-heading"><span>01 / 主角 · 厨师战士</span><p>白色厨师服、红色领巾与腰带，配合带刺护肩，形成鲜明的角色轮廓。</p></div>
+          <div class="study-pair">
+            <figure><div class="character-image"><img src="assets/chef-concept.jpg" alt="我绘制的厨师主角角色设计原画"></div><figcaption>角色原画 <span>由我绘制</span></figcaption></figure>
+            <figure><div class="character-image model-image"><img src="assets/chef-character.png" alt="厨师主角的 3D 角色造型展示"></div><figcaption>3D 造型 <span>AI 辅助建模</span></figcaption></figure>
+          </div>
+        </article>
+        <article class="character-study">
+          <div class="study-heading"><span>02 / 敌人 · 小怪</span><p>裹头布、苍白身形与破损衣物，让它与明亮的主角形成对照。</p></div>
+          <div class="study-pair">
+            <figure><div class="character-image"><img src="assets/enemy-concept.jpg" alt="我绘制的小怪角色设计原画"></div><figcaption>角色原画 <span>由我绘制</span></figcaption></figure>
+            <figure><div class="character-image model-image"><img src="assets/chef-enemy.png" alt="小怪的 3D 角色造型展示"></div><figcaption>3D 造型 <span>AI 辅助建模</span></figcaption></figure>
+          </div>
+        </article>
+      </div>
+      <p class="asset-note">角色概念与原画由我设计、绘制；展示的 3D 模型使用 AI 辅助制作。页面海报是根据角色形象制作的概念视觉。</p>
+    </section>
+    <footer><a href="index.html#work">← 返回作品集</a><span>LI HENG / SELECTED WORK</span></footer>
+  </main>
+<script src="asset-chunks.js"></script><script>
+    const video=document.querySelector('video');
+    window.loadChunkedAsset('assets/videos/chef-gameplay-demo.mp4',4,'video/mp4').then(blob=>{
+      const url=URL.createObjectURL(blob);
+      video.src=url;video.load();
+      const download=document.getElementById('chef-video-download');
+      download.href=url;download.download='chef-gameplay-demo.mp4';
+    }).catch(()=>{video.insertAdjacentHTML('afterend','<p>视频加载失败，请稍后刷新页面。</p>')});
+  </script></body>
+</html>
